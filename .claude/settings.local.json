@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:homecomfortair.net.au)",
+      "Bash(gh auth *)",
+      "Bash(gh --version)"
+    ]
+  }
+}
